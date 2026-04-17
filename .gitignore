@@ -1,0 +1,31 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+backend/freshness_model.h5
+
+# Project specific
+backend/data/
+backend/uploads/
+*.zip
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Flutter (if any left)
+frontend/build/
+frontend/.dart_tool/
+frontend/.packages
+frontend/.pub/
+frontend/pubspec.lock

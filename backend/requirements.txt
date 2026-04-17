@@ -1,0 +1,11 @@
+flask
+flask-cors
+tensorflow>=2.10.0
+opencv-python
+numpy
+pillow
+matplotlib
+pytest
+streamlit
+requests
+scipy
